@@ -27,6 +27,8 @@ LINE = (
     "it is sunny, in writing, forever."
 )
 
+# Verified by running main.py: entry.txt holds this 98-character line
+# plus one trailing newline (99 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
